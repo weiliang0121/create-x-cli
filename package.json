@@ -1,0 +1,42 @@
+{
+  "name": "create-x-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool for creating monorepo projects with multiple templates",
+  "type": "module",
+  "bin": {
+    "create-x-cli": "./bin/index.js"
+  },
+  "scripts": {
+    "dev": "node bin/index.js",
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "monorepo",
+    "turbo",
+    "pnpm",
+    "changesets",
+    "scaffolding"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "ora": "^7.0.1",
+    "fs-extra": "^11.2.0",
+    "validate-npm-package-name": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.10.5",
+    "@types/validate-npm-package-name": "^4.0.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
